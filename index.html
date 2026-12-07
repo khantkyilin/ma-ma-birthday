@@ -1,74 +1,17 @@
 <!doctype html>
-<html lang="my">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#ffd8e8">
-<title>For Ma Ma ♡</title>
+<html lang="my"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#8f1028"><title>Happy Birthday, Ma Ma Bu Buu</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap');
-:root{--pink:#ff77a8;--rose:#e84f89;--ink:#74324f;--glass:rgba(255,255,255,.76)}
-*{box-sizing:border-box}
-body{margin:0;min-height:100svh;overflow-x:hidden;display:grid;place-items:center;padding:24px 16px;color:var(--ink);font-family:"Quicksand","Noto Sans Myanmar",sans-serif;background:linear-gradient(145deg,#fff0f6 0%,#ffd6e7 45%,#ffc4dc 100%)}
-body:before,body:after{content:"";position:fixed;width:260px;height:260px;border-radius:50%;filter:blur(2px);opacity:.55;pointer-events:none}
-body:before{background:#fff;top:-100px;left:-80px}body:after{background:#ff9ec4;right:-100px;bottom:-100px}
-.wrap{width:min(100%,440px);position:relative;z-index:1}
-.card{position:relative;text-align:center;padding:34px 25px 28px;border:1px solid rgba(255,255,255,.9);border-radius:32px;background:var(--glass);box-shadow:0 22px 70px rgba(175,54,104,.17);backdrop-filter:blur(12px)}
-.topline{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:#c45a83;font-weight:700}
-.bigheart{font-size:58px;line-height:1.3;filter:drop-shadow(0 8px 12px #f4a2c4);animation:beat 1.6s ease-in-out infinite}
-h1{font-size:clamp(27px,7vw,34px);line-height:1.5;margin:10px 0 5px;color:#c13f75}
-.subtitle{font-size:15px;line-height:1.9;color:#a85b7a;margin:0 auto 22px;max-width:290px}
-button{font:700 15px "Quicksand","Noto Sans Myanmar",sans-serif;border:0;border-radius:100px;padding:14px 22px;color:white;background:linear-gradient(120deg,#ff8fba,#e84f89);box-shadow:0 9px 22px #e84f8945;cursor:pointer;transition:transform .2s}
-button:active{transform:scale(.97)}
-.tiny{font-size:12px;color:#b67891;margin-top:18px}
-#letter{display:none;text-align:left;margin-top:22px;padding:21px 18px;border-radius:22px;background:#fff9fc;border:1px solid #ffe0ec;animation:show .7s ease both}
-#letter .salute{text-align:center;color:#d4437c;font-weight:700;font-size:20px}
-#letter p{font-size:15px;line-height:2;margin:12px 0}
-.signature{text-align:right;color:#cf5483;font-weight:700}
-.footer{text-align:center;font-size:12px;color:#b35e82;margin-top:16px}
-.float{position:fixed;z-index:0;bottom:-35px;pointer-events:none;animation:rise linear forwards;opacity:.8}
-.sparkle{position:absolute;color:#ff8bb5;font-size:18px}
-.s1{top:28px;left:24px}.s2{top:74px;right:25px}.s3{bottom:35px;left:35px}
-@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
-@keyframes show{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-@keyframes rise{to{transform:translateY(-115svh) rotate(28deg);opacity:0}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-<main class="wrap">
-  <span class="sparkle s1">✧</span><span class="sparkle s2">♡</span><span class="sparkle s3">✦</span>
-  <section class="card">
-    <div class="topline">a little letter for you</div>
-    <div class="bigheart">💗</div>
-    <h1>မမအတွက်ပါ ♡</h1>
-    <p class="subtitle">ကိုယ်ပြောချင်တဲ့ စကားလေးတစ်ခုရှိတယ်…<br>ဖွင့်ဖတ်ပေးမလား မမရေ? 🥺</p>
-    <button id="open" type="button">စာလေးဖွင့်ကြည့်ပါ 💌</button>
-    <section id="letter" aria-live="polite">
-      <div class="salute">မမရေ… 🌷</div>
-      <p>မမကို အရမ်းလွမ်းတယ်ဗျာ 😭💗</p>
-      <p>မမနဲ့ စကားပြောခဲ့ရတဲ့ အချိန်လေးတွေကို ခဏခဏ သတိရမိတယ်။ အဝေးမှာရှိနေပေမဲ့ မမကို သတိရနေတဲ့စိတ်လေးကတော့ ဒီမှာပဲ ရှိနေတယ်နော်။</p>
-      <p>ဒီစာလေးက မမပြုံးမိသွားစေဖို့ ကိုယ်ပို့လိုက်တဲ့ စာလေးပါ။ ကိုယ့်ရဲ့ခံစားချက်လေးကို ဖတ်ပေးလို့ ကျေးဇူးပါ မမ။ 🫶🏻</p>
-      <p class="signature">လွမ်းနေတဲ့သူဆီက… ♡</p>
-    </section>
-    <div class="tiny">made with a little bit of love ✨</div>
-  </section>
-  <div class="footer">♡ for Ma Ma, always with kindness ♡</div>
-</main>
-<script>
-document.getElementById('open').addEventListener('click',function(){
-  document.getElementById('letter').style.display='block';
-  this.style.display='none';
-  const emojis=['♡','💗','💕','✧','💖'];
-  for(let i=0;i<24;i++){
-    const e=document.createElement('span');e.className='float';
-    e.textContent=emojis[Math.floor(Math.random()*emojis.length)];
-    e.style.left=Math.random()*100+'vw';
-    e.style.fontSize=(16+Math.random()*19)+'px';
-    e.style.animationDuration=(5+Math.random()*5)+'s';
-    document.body.appendChild(e);setTimeout(()=>e.remove(),10500);
-  }
-});
-</script>
-</body>
-</html>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#fff7f5;font-family:system-ui,"Noto Sans Myanmar",sans-serif;background:radial-gradient(circle at 50% 15%,#d94b64,#9c1733 42%,#430817);overflow-x:hidden}.wrap{min-height:100vh;display:grid;place-items:center;padding:28px 16px}.card{width:min(100%,560px);text-align:center;padding:32px 22px;border:1px solid #ffffff55;border-radius:28px;background:#ffffff20;box-shadow:0 24px 70px #19000855}.eyebrow{letter-spacing:3px;font-size:11px;color:#ffdce2}.heart{font-size:56px;margin:16px 0 8px;animation:beat 1.25s infinite;filter:drop-shadow(0 5px 14px #ff8ca5)}@keyframes beat{0%,100%{transform:scale(1)}15%,45%{transform:scale(1.13)}30%{transform:scale(1)}}h1{font-size:clamp(34px,9vw,54px);line-height:1.15;margin:12px 0;color:white}.name{color:#ffd2dc}.lead{color:#ffe8eb;line-height:1.9}.note{text-align:left;white-space:pre-line;line-height:2;color:#5a1727;background:#fff3f1;border-radius:20px;padding:22px 18px;margin:20px 0;font-size:16px}button{border:0;border-radius:999px;padding:14px 22px;background:#fff0f2;color:#94142f;font-size:15px;font-weight:700}#surprise{display:none;color:#ffe0e6;line-height:1.9;margin-top:18px}.footer{margin-top:22px;color:#ffd5dd;font-size:12px}.float{position:fixed;bottom:-30px;color:#ffc0ce;animation:rise linear forwards;pointer-events:none}@keyframes rise{to{transform:translateY(-110vh);opacity:0}}
+</style></head><body><main class="wrap"><section class="card"><div class="eyebrow">A little birthday surprise</div><div class="heart">♥</div><h1>HAPPY BIRTHDAY<br><span class="name">Ma Ma Bu Buu</span></h1><p class="lead">ဒီနေ့လေးက မမအတွက် အမှတ်တရနဲ့ ပျော်ရွှင်မှုတွေ ပြည့်နေပါစေ။</p>
+<div class="note">မမရေ....
+HAPPY BIRTHDAYပါနော်🫶♥️
+မွေးနေ့ကစလို့နောက်နှစ်တွေအများကြီးပျော်ရွှင်ပါစေနော်မမ🫶♥️
+ချစ်ရတဲ့မိသားနဲ့လည်းတစ်သက်လုံးပျော်ပျော်ရွှင်ရွှင်ဖြတ်သန်းနိုင်ပါစေ။
+ရေမြေခြားမှာအစစအရာရာအဆင်ပြေပါစေနော်🫶♥️
+မကောင်းတဲ့အရာရာတိုင်းနဲ့ဝေးကွာပါစေ ပျော်စရာအချိန်ကောင်းလေးတွေပဲပိုင်ဆိုင်နိုင်ပါစေ
+စိတ်ရောလူပါကျန်းမာပါစေနော်မမ🫶♥️
+ဒီခလေးကိုလည်းများများချစ်လာနိုင်ပါစေ🤭🫶
+ချစ်တယ်မမလေးရေ🫶♥️
+ပျော်ရွှင်စရာမွေးနေ့လေးဖြစ်ပါစေနော်မမ🫶♥️</div>
+<button id="surpriseBtn">နှလုံးသားထဲက စာလေး ဖွင့်ကြည့်ပါ ♥</button><p id="surprise">ဒီစာမျက်နှာလေးက မမအတွက် သီးသန့်လုပ်ထားတဲ့ အမှတ်တရလေးပါ။<br>ဒီနေ့မှာ အပျော်ရွှင်ဆုံးသူ ဖြစ်ပါစေ။ ❤️</p><div class="footer">Made with warm wishes · Just for your special day</div></section></main>
+<script>const b=document.getElementById('surpriseBtn'),s=document.getElementById('surprise');b.onclick=()=>{s.style.display='block';b.textContent='မမအတွက် ဆုတောင်းပေးနေပါတယ် ♥';for(let i=0;i<18;i++){let h=document.createElement('span');h.className='float';h.textContent='♥';h.style.left=Math.random()*100+'vw';h.style.fontSize=(14+Math.random()*22)+'px';h.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),8500)}};</script></body></html>
